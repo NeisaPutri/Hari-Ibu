@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spesial Untuk Mamaku Tercinta ❤️</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body {
+      background: linear-gradient(135deg, #2e1065, #831843, #1e1b4b);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      overflow: hidden;
+      position: relative;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 24px;
+      padding: 32px 24px;
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+      z-index: 10;
+      animation: fadeIn 1s ease;
+    }
+    .code-badge {
+      background: rgba(15, 23, 42, 0.75);
+      color: #38bdf8;
+      font-family: 'Courier New', monospace;
+      font-size: 12px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      text-align: left;
+      margin-bottom: 20px;
+      border-left: 3px solid #f472b6;
+      line-height: 1.5;
+    }
+    .code-pink { color: #f472b6; }
+    .code-green { color: #34d399; }
+    h1 { font-size: 26px; margin-bottom: 10px; color: #fbcfe8; }
+    p { font-size: 15px; line-height: 1.6; color: #f1f5f9; margin-bottom: 22px; }
+    button {
+      background: linear-gradient(90deg, #ec4899, #f43f5e);
+      color: white;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 999px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(236, 72, 153, 0.4);
+      transition: transform 0.2s;
+    }
+    button:active { transform: scale(0.95); }
+    .secret-box {
+      display: none;
+      margin-top: 20px;
+      padding: 18px;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 16px;
+      animation: popUp 0.5s ease;
+    }
+    .secret-box h3 { color: #fde047; margin-bottom: 8px; font-size: 18px; }
+    .signature { margin-top: 12px; font-size: 13px; font-style: italic; color: #fbcfe8; }
+    
+    /* Animasi Hati Terbang */
+    .heart {
+      position: absolute;
+      bottom: -20px;
+      font-size: 24px;
+      animation: floatUp 4s linear forwards;
+      z-index: 1;
+      pointer-events: none;
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(0.8); opacity: 1; }
+      100% { transform: translateY(-105vh) scale(1.3); opacity: 0; }
+    }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes popUp { from { opacity: 0; transform: scale(0.8); } to { opacity: 1; transform: scale(1); } }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="code-badge">
+      <span class="code-pink">const</span> mama = {<br>
+      &nbsp;&nbsp;kesabaran: <span class="code-green">Infinity</span>,<br>
+      &nbsp;&nbsp;kasihSayang: <span class="code-green">"100% No Error"</span><br>
+      };
+    </div>
+
+    <h1>Selamat Hari Ibu, Ma! 💐</h1>
+    <p>
+      Di dunia yang penuh sama <i>bug</i> dan tugas tiap hari, doa Mama selalu jadi <i>antivirus</i> paling ampuh buat aku.
+    </p>
+
+    <button id="btnKejutan" onclick="bukaKejutan()">Klik Ini Ma ❤️</button>
+
+    <div class="secret-box" id="pesanRahasia">
+      <h3>Terima Kasih Segalanya, Ma!</h3>
+      <p style="margin-bottom: 0; font-size: 14px;">
+        Terima kasih sudah jadi <i>server</i> utama yang nggak pernah <i>down</i> menopang hidup aku. Sehat selalu dan bahagia terus ya, Ma!
+      </p>
+      <div class="signature">— Dari anak Informatika-mu, Neisa 💻❤️</div>
+    </div>
+  </div>
+
+  <script>
+    function bukaKejutan() {
+      // Tampilkan pesan rahasia
+      document.getElementById("pesanRahasia").style.display = "block";
+      document.getElementById("btnKejutan").textContent = "Sayang Mama Selalu ❤️";
+
+      // Munculkan 25 hati terbang secara bertahap
+      const emojis = ["❤️", "💖", "🌸", "💐", "✨"];
+      for (let i = 0; i < 25; i++) {
+        setTimeout(() => {
+          const heart = document.createElement("div");
+          heart.className = "heart";
+          heart.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+          heart.style.left = Math.random() * 100 + "vw";
+          heart.style.animationDuration = (Math.random() * 2 + 3) + "s";
+          document.body.appendChild(heart);
+          setTimeout(() => heart.remove(), 5000);
+        }, i * 150);
+      }
+    }
+  </script>
+
+</body>
+</html>
