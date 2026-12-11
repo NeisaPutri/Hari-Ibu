@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Spesial Untuk Mamaku Tercinta ❤️</title>
+  <title>Spesial Untuk Mama ❤️</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
     body {
@@ -14,7 +14,7 @@
       justify-content: center;
       align-items: center;
       padding: 20px;
-      overflow: hidden;
+      overflow-x: hidden;
       position: relative;
     }
     .card {
@@ -22,7 +22,7 @@
       backdrop-filter: blur(12px);
       border: 1px solid rgba(255, 255, 255, 0.25);
       border-radius: 24px;
-      padding: 32px 24px;
+      padding: 28px 24px;
       width: 100%;
       max-width: 400px;
       text-align: center;
@@ -38,14 +38,14 @@
       padding: 10px 14px;
       border-radius: 12px;
       text-align: left;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
       border-left: 3px solid #f472b6;
       line-height: 1.5;
     }
     .code-pink { color: #f472b6; }
     .code-green { color: #34d399; }
-    h1 { font-size: 26px; margin-bottom: 10px; color: #fbcfe8; }
-    p { font-size: 15px; line-height: 1.6; color: #f1f5f9; margin-bottom: 22px; }
+    h1 { font-size: 25px; margin-bottom: 10px; color: #fbcfe8; }
+    p { font-size: 15px; line-height: 1.6; color: #f1f5f9; margin-bottom: 20px; }
     button {
       background: linear-gradient(90deg, #ec4899, #f43f5e);
       color: white;
@@ -67,12 +67,20 @@
       border-radius: 16px;
       animation: popUp 0.5s ease;
     }
+    .foto-mama {
+      width: 130px;
+      height: 130px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #f472b6;
+      box-shadow: 0 8px 20px rgba(244, 114, 182, 0.45);
+      margin-bottom: 14px;
+    }
     .secret-box h3 { color: #fde047; margin-bottom: 8px; font-size: 18px; }
     .signature { margin-top: 12px; font-size: 13px; font-style: italic; color: #fbcfe8; }
     
-    /* Animasi Hati Terbang */
     .heart {
-      position: absolute;
+      position: fixed;
       bottom: -20px;
       font-size: 24px;
       animation: floatUp 4s linear forwards;
@@ -92,34 +100,33 @@
   <div class="card">
     <div class="code-badge">
       <span class="code-pink">const</span> mama = {<br>
-      &nbsp;&nbsp;kesabaran: <span class="code-green">Infinity</span>,<br>
-      &nbsp;&nbsp;kasihSayang: <span class="code-green">"100% No Error"</span><br>
+      &nbsp;&nbsp;kesabaran: <span class="code-green">"Tanpa Batas"</span>,<br>
+      &nbsp;&nbsp;kasihSayang: <span class="code-green">"100% Selamanya"</span><br>
       };
     </div>
 
     <h1>Selamat Hari Ibu, Ma! 💐</h1>
     <p>
-      Di dunia yang penuh sama <i>bug</i> dan tugas tiap hari, doa Mama selalu jadi <i>antivirus</i> paling ampuh buat aku.
+      Di tengah kesibukan dan capeknya hari-hari aku, doa dan dukungan Mama selalu jadi kekuatan terbesar yang bikin aku terus semangat.
     </p>
 
     <button id="btnKejutan" onclick="bukaKejutan()">Klik Ini Ma ❤️</button>
 
     <div class="secret-box" id="pesanRahasia">
-      <h3>Terima Kasih Segalanya, Ma!</h3>
+      <img src="mama.jpeg" alt="Foto Mama" class="foto-mama">
+      <h3>Terima Kasih Buat Segalanya, Ma!</h3>
       <p style="margin-bottom: 0; font-size: 14px;">
-        Terima kasih sudah jadi <i>server</i> utama yang nggak pernah <i>down</i> menopang hidup aku. Sehat selalu dan bahagia terus ya, Ma!
+        Terima kasih sudah selalu sabar, tulus menyayangi, dan jadi rumah paling nyaman buat aku pulang. Sehat-sehat terus dan bahagia selalu ya, Ma!
       </p>
-      <div class="signature">— Dari anak Informatika-mu, Neisa 💻❤️</div>
+      <div class="signature">— Dari anakmu tersayang, Neisa ❤️</div>
     </div>
   </div>
 
   <script>
     function bukaKejutan() {
-      // Tampilkan pesan rahasia
       document.getElementById("pesanRahasia").style.display = "block";
       document.getElementById("btnKejutan").textContent = "Sayang Mama Selalu ❤️";
 
-      // Munculkan 25 hati terbang secara bertahap
       const emojis = ["❤️", "💖", "🌸", "💐", "✨"];
       for (let i = 0; i < 25; i++) {
         setTimeout(() => {
